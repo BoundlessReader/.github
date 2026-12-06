@@ -7,13 +7,13 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="https://raw.githubusercontent.com/BoundlessReader/BoundlessReader/main/.github/assets/icon.png" width="28" align="top"> Reader</h3>
+      <h3><img src="reader.png" width="28" align="top"> Reader</h3>
       <p>Manga, manhwa, comics and light novels. On iPhone, iPad, Android, Mac and Windows.</p>
       <p><a href="https://github.com/BoundlessReader/BoundlessReader/releases/latest"><b>Download</b></a> · <a href="https://github.com/BoundlessReader/BoundlessReader">Repository</a> · <a href="https://github.com/BoundlessReader/BoundlessReader/issues/new/choose">Report an issue</a></p>
       <a href="https://github.com/BoundlessReader/BoundlessReader/releases/latest"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FBoundlessReader%2FBoundlessReader%2Fbadges%2Frelease.json&style=flat-square&labelColor=141415&color=D9B25A" alt="Latest Reader release"></a>
     </td>
     <td width="50%" valign="top">
-      <h3><img src="https://raw.githubusercontent.com/BoundlessReader/BoundlessPlayer/main/.github/assets/icon.png" width="28" align="top"> Player</h3>
+      <h3><img src="player.png" width="28" align="top"> Player</h3>
       <p>Movies, series and anime, one player. On iPhone, iPad, Mac, Android and Windows.</p>
       <p><a href="https://github.com/BoundlessReader/BoundlessPlayer/releases/latest"><b>Download</b></a> · <a href="https://github.com/BoundlessReader/BoundlessPlayer">Repository</a> · <a href="https://github.com/BoundlessReader/BoundlessPlayer/issues/new/choose">Report an issue</a></p>
       <a href="https://github.com/BoundlessReader/BoundlessPlayer/releases/latest"><img src="https://img.shields.io/github/v/release/BoundlessReader/BoundlessPlayer?style=flat-square&labelColor=141415&color=D9B25A&label=release" alt="Latest Player release"></a>
