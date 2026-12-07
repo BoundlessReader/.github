@@ -4,22 +4,18 @@
 
 </div>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><img src="reader.png" width="28" align="top"> Reader</h3>
-      <p>Manga, manhwa, comics and light novels. On iPhone, iPad, Android, Mac and Windows.</p>
-      <p><a href="https://github.com/BoundlessReader/BoundlessReader/releases/latest"><b>Download</b></a> · <a href="https://github.com/BoundlessReader/BoundlessReader">Repository</a> · <a href="https://github.com/BoundlessReader/BoundlessReader/issues/new/choose">Report an issue</a></p>
-      <a href="https://github.com/BoundlessReader/BoundlessReader/releases/latest"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FBoundlessReader%2FBoundlessReader%2Fbadges%2Frelease.json&style=flat-square&labelColor=141415&color=D9B25A" alt="Latest Reader release"></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><img src="player.png" width="28" align="top"> Player</h3>
-      <p>Movies, series and anime, one player. On iPhone, iPad, Mac, Android and Windows.</p>
-      <p><a href="https://github.com/BoundlessReader/BoundlessPlayer/releases/latest"><b>Download</b></a> · <a href="https://github.com/BoundlessReader/BoundlessPlayer">Repository</a> · <a href="https://github.com/BoundlessReader/BoundlessPlayer/issues/new/choose">Report an issue</a></p>
-      <a href="https://github.com/BoundlessReader/BoundlessPlayer/releases/latest"><img src="https://img.shields.io/github/v/release/BoundlessReader/BoundlessPlayer?style=flat-square&labelColor=141415&color=D9B25A&label=release" alt="Latest Player release"></a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/BoundlessReader/BoundlessReader/releases/latest"><img src="reader-card.png" width="49%" alt="Boundless Reader: manga, manhwa, comics and novels. Every series you read, in one library, on every device. Download."></a>
+  <a href="https://github.com/BoundlessReader/BoundlessPlayer/releases/latest"><img src="player-card.png" width="49%" alt="Boundless Player: movies, series and anime, one player. Your place follows you. Download."></a>
+</p>
+
+**Reader** &nbsp; [Download](https://github.com/BoundlessReader/BoundlessReader/releases/latest) · [Repository](https://github.com/BoundlessReader/BoundlessReader) · [Report an issue](https://github.com/BoundlessReader/BoundlessReader/issues/new/choose) &nbsp; [![Latest Reader release](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FBoundlessReader%2FBoundlessReader%2Fbadges%2Frelease.json&style=flat-square&labelColor=141415&color=D9B25A)](https://github.com/BoundlessReader/BoundlessReader/releases/latest)
+
+**Player** &nbsp; [Download](https://github.com/BoundlessReader/BoundlessPlayer/releases/latest) · [Repository](https://github.com/BoundlessReader/BoundlessPlayer) · [Report an issue](https://github.com/BoundlessReader/BoundlessPlayer/issues/new/choose) &nbsp; [![Latest Player release](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FBoundlessReader%2FBoundlessPlayer%2Fbadges%2Frelease.json&style=flat-square&labelColor=141415&color=D9B25A)](https://github.com/BoundlessReader/BoundlessPlayer/releases/latest)
+
+<br>
+
+<a href="https://github.com/BoundlessReader/downloads"><img src="https://raw.githubusercontent.com/BoundlessReader/downloads/main/chart.svg" width="100%" alt="Downloads over time: Reader, Player and both together"></a>
 
 <div align="center">
 
